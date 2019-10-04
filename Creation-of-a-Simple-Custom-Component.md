@@ -5,7 +5,7 @@ In this example, we are going to create a simple Alert Component based on React 
 1. Add alert/Alert.js in react-app/src/components
 1. Add the new component in MappedComponent.js
 1. Add an Exporter
-1. Customized the Dialog Window
+1. Customize the Author Dialog Window
 
 ## Setup to add React Bootstrap
 Before we start, we will add bootstrap to the package.json in react-app/package.json. Your dependencies should now look like this one:
