@@ -22,7 +22,7 @@ Before we start, we will add bootstrap to the package.json in react-app/package.
 ## Add alert/Alert.js in react-app/src/components
 The code will look like the following: 
 ```TypeScript
-export default class Alert extends Component {
+export default class AEMAlert extends Component {
     render() {
         let innercontent = this.props.alertMessage;
         // use React Bootstrap to display the alert below
