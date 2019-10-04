@@ -55,6 +55,27 @@ require('./list/List');
 require('./alert/Alert');
 ```
 
+## Add an Exporter
+
+In order for the custom component to interact with the AEM, we need to build an exporter that will emit the AlertMessage per the author configuration. To do so, we need to:
+
+1. Add Alert Interface in com.adobe.aem.guides.wkndevents.core.models
+1. Add AlertImpl for the implementation in com.adobe.aem.guides.wkndevents.core.models.impl
+
+If you checkout the code, the Alert Interface is straightforward as we need to only extend the com.adobe.cq.export.json.ComponentExporter to implement it and add the getter for our custom property
+
+```
+package com.adobe.aem.guides.wkndevents.core.models;
+import javax.annotation.Nullable;
+import com.adobe.cq.export.json.ComponentExporter;
+
+public interface Alert extends ComponentExporter {
+	
+	@Nullable
+	public String getAlertMessage();
+}
+```
+
 
 
 
