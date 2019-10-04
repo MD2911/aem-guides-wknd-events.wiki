@@ -8,7 +8,14 @@ Hopefully by the end of the tutorial, we can have better understanding on using 
 
 # Creation of a Simple Custom Component
 
-## Setup
+In this example, we are going to create a simple Alert Component based on React Bootstrap and have it be authored in AEM. In the end will enable the Message to be configurable by the Author. The React Code is an extension from Adobe Component. In order to make the component work we will do the following:
+1. Setup to add React Bootstrap
+1. Add alert/Alert.js in react-app/src/components
+1. Add the new component in MappedComponent.js
+1. Add an Exporter
+1. Customized the Dialog Window
+
+## Setup to add React Bootstrap
 Before we start, we will add bootstrap to the package.json in react-app/package.json. Your dependencies should now look like this one:
 
 ```    
@@ -19,15 +26,8 @@ Before we start, we will add bootstrap to the package.json in react-app/package.
   },...
 ```
 
-## React Component
-
-In this example, we are going to create a simple Alert Component based on React Bootstrap and have it be authored in AEM. In the end will enable the Message to be configurable by the Author. The React Code is an extension from Adobe Component. In order to make the component work we will do the following:
-1. Add alert/Alert.js in react-app/src/components
-1. Add the new comnponent in MappedComponent.js
-
+## Add alert/Alert.js in react-app/src/components
 The code will look like the following: 
-
-### Adding alert/Alert.js
 ```TypeScript
 export default class Alert extends Component {
     render() {
@@ -42,7 +42,7 @@ export default class Alert extends Component {
 }
 ```
 
-### Adding MappedComponent.js
+## Add the new component in MappedComponent.js
 Maker sure that you also update MappedComponent.js to include the new component so that it will show in the AEM Component selection for the author to use
 
 ```
