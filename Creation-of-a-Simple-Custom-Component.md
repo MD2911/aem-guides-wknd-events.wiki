@@ -37,6 +37,12 @@ export default class AEMAlert extends Component {
 
 This code should be straighforwards. The props.alertMessage will be populated from the JSON that will later utilize the Exporter (discussed later). Once the property is obtained, we will use Alert from Bootstrap to render the Component
 
+In order to use the default css, add the Bootstrap css to aem-guides-wknd-events/react-app/src/index.js using the following line:
+
+```
+import 'bootstrap/dist/css/bootstrap.min.css';
+```
+
 ## Add the new component in MappedComponent.js
 Maker sure that you also update MappedComponent.js to include the new component so that it will show in the AEM Component selection for the author to use
 
