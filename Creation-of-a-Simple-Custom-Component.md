@@ -5,6 +5,7 @@ In this example, we are going to create a simple Alert Component based on React 
 1. Add alert/Alert.js in react-app/src/components
 1. Add the new component in MappedComponent.js
 1. Add an Exporter
+1. Configuring Component in AEM
 1. Customize the Author Dialog Window
 
 ## Setup to add React Bootstrap
@@ -68,7 +69,7 @@ public interface Alert extends ComponentExporter {
 }
 ```
 
-
+## Configuring Component in AEM
 
 
 
