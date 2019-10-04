@@ -37,6 +37,16 @@ export default class Alert extends Component {
 }
 ```
 
+Maker sure that you also update MappedComponent.js to include the new component so that it will show in the AEM Component selection for the author to use
+
+```
+require('./page/Page');
+require('./text/Text');
+require('./image/Image');
+require('./list/List');
+require('./alert/Alert');
+```
+
 
 
 
