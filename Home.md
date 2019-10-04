@@ -27,6 +27,7 @@ In this example, we are going to create a simple Alert Component based on React 
 
 The code will look like the following: 
 
+### Adding alert/Alert.js
 ```TypeScript
 export default class Alert extends Component {
     render() {
@@ -41,6 +42,7 @@ export default class Alert extends Component {
 }
 ```
 
+### Adding MappedComponent.js
 Maker sure that you also update MappedComponent.js to include the new component so that it will show in the AEM Component selection for the author to use
 
 ```
