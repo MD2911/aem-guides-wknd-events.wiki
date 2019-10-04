@@ -71,6 +71,7 @@ public interface Alert extends ComponentExporter {
 
 ## Configuring Component in AEM
 
+In order for the Author to use the component in AEM, we also need to register the component there. To do so, navigate to aem-guides-wknd-events/ui.apps/src/main/content/jcr_root/apps/wknd-events/components and create a new alert folder
 
 
 
