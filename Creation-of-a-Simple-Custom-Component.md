@@ -92,7 +92,7 @@ We also include a custom dialog for the alert message by creating _cq_dialog fol
 
 There you will see .content.xml with the following content:
 
-```
+```XML
 <?xml version="1.0" encoding="UTF-8"?>
 <jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" 
     xmlns:cq="http://www.day.com/jcr/cq/1.0" 
