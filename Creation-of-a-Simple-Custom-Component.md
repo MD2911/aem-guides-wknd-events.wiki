@@ -57,13 +57,12 @@ In order for the custom component to interact with the AEM, we need to build an 
 
 If you checkout the code, the Alert Interface is straightforward as we need to only extend the com.adobe.cq.export.json.ComponentExporter to implement it and add the getter for our custom property
 
-```
+```Java
 package com.adobe.aem.guides.wkndevents.core.models;
 import javax.annotation.Nullable;
 import com.adobe.cq.export.json.ComponentExporter;
 
 public interface Alert extends ComponentExporter {
-	
 	@Nullable
 	public String getAlertMessage();
 }
@@ -73,7 +72,7 @@ public interface Alert extends ComponentExporter {
 
 In order for the Author to use the component in AEM, we also need to register the component there. To do so, navigate to aem-guides-wknd-events/ui.apps/src/main/content/jcr_root/apps/wknd-events/components and create a new alert folder. In it, we will add .content.xml with the following content:
 
-```
+```XML
 <?xml version="1.0" encoding="UTF-8"?>
 <jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" 
 	xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0"
