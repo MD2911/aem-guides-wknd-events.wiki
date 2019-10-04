@@ -12,6 +12,7 @@ We will add bootstrap to the package.json in dependencies. Your dependencies sho
 `  .....
     "react-router-dom": "^5.0.0",
     "react-scripts": "^2.1.8",
+
     "react-styleguidist": "^9.0.6",
     "react-bootstrap": "1.0.0-beta.13"
   },`
