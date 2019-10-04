@@ -23,7 +23,7 @@ Before we start, we will add bootstrap to the package.json in react-app/package.
 
 In this example, we are going to create a simple Alert Component based on React Bootstrap and have it be authored in AEM. In the end will enable the Message to be configurable by the Author. The React Code is an extension from Adobe Component
 
-```
+```TypeScript
 export default class Alert extends Component {
     render() {
         let innercontent = this.props.alertMessage;
