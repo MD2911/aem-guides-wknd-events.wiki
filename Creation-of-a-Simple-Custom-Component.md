@@ -6,7 +6,7 @@ In this example, we are going to create a simple Alert Component based on React 
 1. Add the new component in MappedComponent.js
 1. Add an Exporter
 1. Configuring Component in AEM
-1. Customize the Author Dialog Window
+
 
 ## Setup to add React Bootstrap
 Before we start, we will add bootstrap to the package.json in react-app/package.json. Your dependencies should now look like this one:
@@ -71,7 +71,16 @@ public interface Alert extends ComponentExporter {
 
 ## Configuring Component in AEM
 
-In order for the Author to use the component in AEM, we also need to register the component there. To do so, navigate to aem-guides-wknd-events/ui.apps/src/main/content/jcr_root/apps/wknd-events/components and create a new alert folder
+In order for the Author to use the component in AEM, we also need to register the component there. To do so, navigate to aem-guides-wknd-events/ui.apps/src/main/content/jcr_root/apps/wknd-events/components and create a new alert folder. In it, we will add .content.xml with the following content:
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" 
+	xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0"
+    jcr:primaryType="cq:Component"
+    jcr:title="Alert Component"
+    componentGroup="WKND Events - Content"/>
+```
 
 
 
