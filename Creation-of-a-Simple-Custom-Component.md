@@ -11,10 +11,11 @@ In this example, we are going to create a simple Alert Component based on React 
 ## Setup to add React Bootstrap
 Before we start, we will add bootstrap to the package.json in react-app/package.json. Your dependencies should now look like this one:
 
-```    
-"react-router-dom": "^5.0.0",
+```   
+    ...
     "react-scripts": "^2.1.8",
     "react-styleguidist": "^9.0.6",
+    "bootstrap": "4.3.1",
     "react-bootstrap": "1.0.0-beta.13"
   },...
 ```
