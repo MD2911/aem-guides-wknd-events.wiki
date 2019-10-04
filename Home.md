@@ -9,13 +9,11 @@ Hopefully by the end of the tutorial, we can have better understanding on using 
 # Setup
 We will add bootstrap to the package.json in dependencies. Your dependencies should look like this one:
 
-`  
-
-    "react-router-dom": "^5.0.0",
-    "react-scripts": "^2.1.8",
-    "react-styleguidist": "^9.0.6",
-    "react-bootstrap": "1.0.0-beta.13"
-  },`
+`    "react-router-dom": "^5.0.0",`
+   `"react-scripts": "^2.1.8",`
+    `"react-styleguidist": "^9.0.6",`
+    `"react-bootstrap": "1.0.0-beta.13"`
+  `},...`
 
 # Creation of a Simple Custom Component
 
