@@ -25,7 +25,6 @@ In this example, we are going to create a simple Alert Component based on React 
 export default class Alert extends Component {
     render() {
         let innercontent = this.props.alertMessage;
-
         // use React Bootstrap to display the alert below
         return (
             <Alert variant='info'>
