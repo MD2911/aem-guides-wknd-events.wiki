@@ -88,5 +88,53 @@ In order for the Author to use the component in AEM, we also need to register th
     componentGroup="WKND Events - Content"/>
 ```
 
+We also include a custom dialog for the alert message by creating _cq_dialog folder under aem-guides-wknd-events/ui.apps/src/main/content/jcr_root/apps/wknd-events/alert
+
+There you will see .content.xml with the following content:
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" 
+    xmlns:cq="http://www.day.com/jcr/cq/1.0" 
+    xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+    jcr:primaryType="nt:unstructured"
+    jcr:title="Alert Custom Dialog"
+    sling:resourceType="cq/gui/components/authoring/dialog">
+    <content
+        jcr:primaryType="nt:unstructured"
+        jcr:title="Alert Comp"
+        sling:resourceType="granite/ui/components/foundation/container"
+        >
+        <layout
+            jcr:primaryType="nt:unstructured"
+            sling:resourceType="granite/ui/components/foundation/layouts/tabs"
+            type="nav"/>
+        <items jcr:primaryType="nt:unstructured">
+            <config
+                jcr:primaryType="nt:unstructured"
+                jcr:title="Config"
+                sling:resourceType="granite/ui/components/foundation/section">
+                <layout
+                    jcr:primaryType="nt:unstructured"
+                    sling:resourceType="granite/ui/components/foundation/layouts/fixedcolumns"/>
+                <items jcr:primaryType="nt:unstructured">
+                    <columns
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/foundation/container">
+                        <items jcr:primaryType="nt:unstructured">
+                            <alertMessage
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/foundation/form/textfield"
+                                fieldLabel="Alert Message"
+                                name="./alertMessage"/>
+                        </items>
+                    </columns>
+                </items>
+            </config>
+        </items>
+    </content>
+</jcr:root>
+```
+
 
 
