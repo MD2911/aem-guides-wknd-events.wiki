@@ -11,17 +11,17 @@ Hopefully by the end of the tutorial, we can have better understanding on using 
 ## Setup
 Before we start, we will add bootstrap to the package.json in react-app/package.json. Your dependencies should now look like this one:
 
-`    "react-router-dom": "^5.0.0",`
-   `"react-scripts": "^2.1.8",`
-    `"react-styleguidist": "^9.0.6",`
-    `"react-bootstrap": "1.0.0-beta.13"`
-  `},...`
+```    "react-router-dom": "^5.0.0",
+    "react-scripts": "^2.1.8",
+    "react-styleguidist": "^9.0.6",
+    "react-bootstrap": "1.0.0-beta.13"
+  },...```
 
 ## React Component
 
 In this example, we are going to create a simple Alert Component based on React Bootstrap and have it be authored in AEM. In the end will enable the Message to be configurable by the Author. The React Code is an extension from Adobe Component
 
-`
+```
 export default class Alert extends Component {
     render() {
         let innercontent = this.props.alertMessage;
@@ -33,7 +33,7 @@ export default class Alert extends Component {
         );                 
     }
 }
-`
+```
 
 
 
