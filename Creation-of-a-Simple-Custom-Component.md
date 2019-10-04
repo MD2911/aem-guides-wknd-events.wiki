@@ -75,6 +75,21 @@ public interface Alert extends ComponentExporter {
 }
 ```
 
+The implementation is also straightforward. Most of the implementation is using Sling Annotation, we will just need to override the getter. Should you need to create your own custom component, you could follow the same pattern. Just ensure to map to the right component in:
+
+```Java
+static final String RESOURCE_TYPE = "wknd-events/components/content/alert";
+```
+
+where it would be later used in 
+
+```Java
+@Override
+public String getExportedType() {
+    return RESOURCE_TYPE;
+}
+```
+
 ## Configuring Component in AEM
 
 In order for the Author to use the component in AEM, we also need to register the component there. To do so, navigate to aem-guides-wknd-events/ui.apps/src/main/content/jcr_root/apps/wknd-events/components and create a new alert folder. In it, we will add .content.xml with the following content:
