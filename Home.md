@@ -11,7 +11,8 @@ Hopefully by the end of the tutorial, we can have better understanding on using 
 ## Setup
 Before we start, we will add bootstrap to the package.json in react-app/package.json. Your dependencies should now look like this one:
 
-```    "react-router-dom": "^5.0.0",
+```    
+"react-router-dom": "^5.0.0",
     "react-scripts": "^2.1.8",
     "react-styleguidist": "^9.0.6",
     "react-bootstrap": "1.0.0-beta.13"
