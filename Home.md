@@ -16,7 +16,8 @@ Before we start, we will add bootstrap to the package.json in react-app/package.
     "react-scripts": "^2.1.8",
     "react-styleguidist": "^9.0.6",
     "react-bootstrap": "1.0.0-beta.13"
-  },...```
+  },...
+```
 
 ## React Component
 
