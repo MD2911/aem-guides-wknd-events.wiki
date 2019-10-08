@@ -1,4 +1,4 @@
-# Summary of content
+# Objective
 
 This fork extended the tutorial that Adobe created for myself and others to use. I created this fork so that I remember the core concepts that I may need in the future for my team. 
 
