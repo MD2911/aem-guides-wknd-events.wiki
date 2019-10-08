@@ -12,7 +12,6 @@ The process of setting up the dynamic container is very similar to building a si
 In order for the React Component to be able to render the content, we need an exporter to show the JSON Representation of the child components. We could simply do so by implementing the *ContainerExporter* in our interface
 
 ```Java
-
 public interface MyAccordion extends ComponentExporter, ContainerExporter {
 }
 ```
@@ -94,4 +93,31 @@ Implementing the exporter will give us the following JSON for the Accordion with
     ":type": "wknd-events/components/content/myaccordion"
 }
 ```
+## Creating the React Component
+
+Under the react-app/src/components, we will add myaccordion/MyAccordion.js. This class will extend ResponsiveGrid from AEM @adobe/cq-react-editable-components so that it will have the necessary variables for the child components in array super.childComponents. We can think each member of the super.childComponents as the component that the author added in the Authoring Environment. 
+
+For the Accordion, the render can iterate each of the array and put it in the React Bootstrap elements:
+
+```Typescript
+for (const [index, value] of super.childComponents.entries()) {
+    // each of the super.childComponents are enclosed in a div, therefore
+    // we can always put them in whatever position we want
+    items.push(   
+        <Card>
+            <Card.Header>
+                <Accordion.Toggle as={Button} variant="link" eventKey="0">
+                    Click me! {index+1}
+                    </Accordion.Toggle>
+                </Card.Header>
+                    <Accordion.Collapse eventKey="0">
+                    <Card.Body>
+                         {super.childComponents[index]}
+                    </Card.Body>
+            </Accordion.Collapse>
+        </Card> 
+    ) ;
+}  
+```
+
 
