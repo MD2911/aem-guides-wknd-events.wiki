@@ -71,3 +71,27 @@ private <T> Map<String, T> getItemModels(
 }
 ```
 
+Implementing the exporter will give us the following JSON for the Accordion with two text components:
+
+```JSON
+"myaccordion": {
+    ":items": {
+        "text": {
+            "text": "<p>Accordion 1</p>\r\n",
+            "richText": true,
+            ":type": "wknd-events/components/content/text"
+        },
+        "text_2061044219": {
+            "text": "<p>Accordion 2</p>\r\n",
+            "richText": true,
+            ":type": "wknd-events/components/content/text"
+        }
+    },
+    ":itemsOrder": [
+        "text",
+        "text_2061044219"
+    ],
+    ":type": "wknd-events/components/content/myaccordion"
+}
+```
+
