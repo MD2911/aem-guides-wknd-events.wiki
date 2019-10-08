@@ -119,5 +119,14 @@ for (const [index, value] of super.childComponents.entries()) {
     ) ;
 }  
 ```
+We can always think of each member of the super.childComponents as a Div (which is currently how AEM will render each one of them) and therefore provides us a mechanic to lay them out as necessary. As always, don't forget to add the Component in MappedComponent.js
 
+```
+require('./page/Page');
+require('./text/Text');
+require('./image/Image');
+require('./list/List');
+require('./alert/AEMAlert');
+require('./myaccordion/MyAccordion');
+```
 
