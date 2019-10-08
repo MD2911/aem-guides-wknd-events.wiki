@@ -17,3 +17,52 @@ public interface MyAccordion extends ComponentExporter, ContainerExporter {
 }
 ```
 
+In order to get the children, the following three methods are implemented:
+
+```Java
+@Override
+	public Map<String, ? extends ComponentExporter> getExportedItems() {
+		if (childComponents == null) {
+			childComponents = getItemModels(request, ComponentExporter.class);
+		}
+
+		return childComponents;
+	}
+	@Override
+	public String[] getExportedItemsOrder() {
+
+		Map<String, ? extends ComponentExporter> models = getExportedItems();
+
+		if (models.isEmpty()) {
+			return ArrayUtils.EMPTY_STRING_ARRAY;
+		}
+
+		return models.keySet().toArray(ArrayUtils.EMPTY_STRING_ARRAY);
+	}
+
+	/**
+	 * Returns a map (resource name => Sling Model class) of the given resource children's Sling Models that can be adapted to {@link T}.
+	 *
+	 * @param slingRequest The current request.
+	 * @param modelClass  The Sling Model class to be adapted to.
+	 * @return Returns a map (resource name => Sling Model class) of the given resource children's Sling Models that can be adapted to {@link T}.
+	 */
+	@Nonnull
+	private <T> Map<String, T> getItemModels(@Nonnull SlingHttpServletRequest slingRequest,
+			@Nonnull Class<T> modelClass) {
+		Map<String, T> itemWrappers = new LinkedHashMap<>();
+
+		Iterable<Resource> iterable = slingModelFilter.filterChildResources(request.getResource().getChildren());
+
+		if (iterable == null) {
+			return itemWrappers;
+		}
+
+		for (final Resource child : iterable) {
+			itemWrappers.put(child.getName(), modelFactory.getModelFromWrappedRequest(slingRequest, child, modelClass));
+		}
+
+		return  itemWrappers;
+	}
+```
+
