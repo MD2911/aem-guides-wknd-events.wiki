@@ -1,1 +1,10 @@
-Welcome to the aem-guides-wknd-events wiki!
+#Summary of content
+
+This fork extended the tutorial that Adobe created for myself and others to use. I created this fork so that I remember the core concepts that I may need in the future for my team. 
+
+## Additional Tutorial
+Additional tutorial branch that I created:
+
+* react/chapter-4/custom-component: Illustrate a simple Alert component using React Bootstrap to help understand how custom component work in AEM-React. See the Wiki page for certain aspects of the code
+* react/chapter-6/dynamic-container: Illustrate the use of parsys to add other components into Accordion dynamically
+
