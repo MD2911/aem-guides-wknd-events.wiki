@@ -35,4 +35,4 @@ Included in serve.json, I've included the following:
 }
 ```
 
-Where we redirect all images/json to redirect to mock images and redirect the page routing to index.html. If you use any other web server, [the react app documentation](https://create-react-app.dev/docs/deployment) covers some of those 
+Where we redirect all images/json to redirect to mock images and redirect the page routing to index.html. If you use any other web server, [the react app documentation](https://create-react-app.dev/docs/deployment) covers the necessary setup for those web servers (Apache, Tomcat)
